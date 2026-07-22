@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>2026년 윤병수 생일&귀국기념 모바일 문제지</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Arial, "Apple SD Gothic Neo", sans-serif; padding: 20px; line-height: 1.6; color: #111827; }
+  h1, h2 { text-align: center; margin: 0.5em 0; }
+  .notice { background: #f9fafb; border: 1px solid #e5e7eb; padding: 14px; border-radius: 8px; margin: 16px 0 24px; }
+  .question { margin: 18px 0 22px; }
+  .q-title { font-weight: 700; margin-bottom: 8px; }
+  .options label { display: block; margin: 6px 0; font-weight: 500; }
+  input[type="text"], textarea { width: 100%; padding: 10px; border: 1px solid #e5e7eb; border-radius: 6px; box-sizing: border-box; }
+  img { max-width: 100%; height: auto; border-radius: 6px; margin: 8px 0; }
+  .actions { margin-top: 20px; display: flex; gap: 10px; }
+  button { background: #2563eb; color: #fff; padding: 12px 16px; border: 0; border-radius: 8px; font-weight: 700; cursor: pointer; }
+  button.secondary { background: #6b7280; }
+  #result { margin-top: 18px; font-weight: 800; }
+  .score-breakdown { margin-top: 8px; font-size: 0.95em; color: #374151; }
+  .nick { margin-top: 8px; color: #374151; font-weight: 600; }
+  .muted { color: #6b7280; font-size: 0.92em; }
+</style>
+</head>
+<body>
+
+<h1>📘 2026년 7월 22일 윤병수 생일기념 문제지</h1>
+
+<div class="notice">
+  <h2>📝 주의사항</h2>
+  <ul>
+    <li>객관식은 1문제당 10만원이 걸려있습니다.</li>
+    <li>주관식은 보너스문제이며 1문제당 2만원이 걸려있습니다.</li>
+    <li>컨닝, 인터넷 검색, 질문하기 등을 <strong>엄격하게 금지</strong>합니다.</li>
+    <li>문제에 이의가 있을 시 <strong>출제자 말이 다 맞는 것으로 간주</strong>합니다.</li>
+    <li>문제를 풀고 채점하신 후 꼭 용돈을 받아 가세요.</li>
+    <li>1시간안에 요구하지 않을시 용돈은 무효가 됩니다.</li>
+  </ul>
+</div>
+
+<form id="quizForm" autocomplete="off">
+  <div class="question">
+    <label class="q-title" for="nickname">닉네임</label>
+    <input type="text" id="nickname" name="nickname" placeholder="닉네임을 입력하세요" required />
+  </div>
+
+  <!-- 1 -->
+  <div class="question" data-q="1">
+    <div class="q-title">1. 정하나의 탄생일은 1985년 12월 18일 입니다. 그렇다면 태어난 시간은? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q1" value="1" /> ① AM 02:05 </label>
+      <label><input type="radio" name="q1" value="2" /> ② AM 02:10 </label>
+      <label><input type="radio" name="q1" value="3" /> ③ PM 02:05 </label>
+      <label><input type="radio" name="q1" value="4" /> ④ PM 02:10 </label>
+      <label><input type="radio" name="q1" value="5" /> ⑤ PM 03:05 </label>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="question" data-q="2">
+    <div class="q-title">2. 윤시우의 주민등록번호 뒷자리를 맞춰보세요! [10만원] </div>
+    <div class="options">
+      <label><input type="radio" name="q2" value="1" /> ① 3559547</label>
+      <label><input type="radio" name="q2" value="2" /> ② 3558425</label>
+      <label><input type="radio" name="q2" value="3" /> ③ 3559317</label>
+      <label><input type="radio" name="q2" value="4" /> ④ 3557357</label>
+      <label><input type="radio" name="q2" value="5" /> ⑤ 3559437</label>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="question" data-q="3">
+    <div class="q-title">3. 윤시우가 선택한 7월 21일 화요일의 저녁메뉴는? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q3" value="1" /> ① 떡볶이</label>
+      <label><input type="radio" name="q3" value="2" /> ② 김치볶음밥</label>
+      <label><input type="radio" name="q3" value="3" /> ③ 돈까스</label>
+      <label><input type="radio" name="q3" value="4" /> ④ 카레</label>
+      <label><input type="radio" name="q3" value="5" /> ⑤ 스파게티 </label>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="question" data-q="4">
+    <div class="q-title">4. 윤시우의 여름방학이 다가옵니다. 여름방학식은 언제일까요? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q4" value="1" /> ① 7월 27일 월</label>
+      <label><input type="radio" name="q4" value="2" /> ② 7월 28일 화</label>
+      <label><input type="radio" name="q4" value="3" /> ③ 7월 29일 수</label>
+      <label><input type="radio" name="q4" value="4" /> ④ 8월 3일 월</label>
+      <label><input type="radio" name="q4" value="5" /> ⑤ 8월 4일 화</label>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="question" data-q="5">
+    <div class="q-title">5. 다음중 우리가족이 여름휴가로 선택한 여행지는? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q5" value="1" /> ① 大阪 </label>
+      <label><input type="radio" name="q5" value="2" /> ② 福岡</label>
+      <label><input type="radio" name="q5" value="3" /> ③ 札幌</label>
+      <label><input type="radio" name="q5" value="4" /> ④ 沖縄</label>
+      <label><input type="radio" name="q5" value="5" /> ⑤ 東京</label>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="question" data-q="6">
+    <div class="q-title">6. 윤병수에게 사다준 비싼 사케의 술 이름은 닷사이 입니다. 닷사이 뒤에 붙은 숫자는 몇일까요? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q6" value="1" /> ① 45</label>
+      <label><input type="radio" name="q6" value="2" /> ② 39</label>
+      <label><input type="radio" name="q6" value="3" /> ③ 23</label>
+      <label><input type="radio" name="q6" value="4" /> ④ 15</label>
+      <label><input type="radio" name="q6" value="5" /> ⑤ 8</label>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="question" data-q="7">
+    <div class="q-title">7. 시우의 5학년 중간평가 등급으로 옳은 것은? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q7" value="1" /> ① 국어 C 영어 B 수학 C</label>
+      <label><input type="radio" name="q7" value="2" /> ② 국어 B 영어 A 수학 C</label>
+      <label><input type="radio" name="q7" value="3" /> ③ 국어 C 영어 A 수학 C</label>
+      <label><input type="radio" name="q7" value="4" /> ④ 국어 C 영어 B 수학 B</label>
+      <label><input type="radio" name="q7" value="5" /> ⑤ 국어 B 영어 A 수학 B</label>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="question" data-q="8">
+    <div class="q-title">8. 시우가 이번 여름 참가하는 캠프의 이름은? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q8" value="1" /> ① 여름방학 영어캠프</label>
+      <label><input type="radio" name="q8" value="2" /> ② 여름방학 체육캠프</label>
+      <label><input type="radio" name="q8" value="3" /> ③ 여름방학 로봇캠프</label>
+      <label><input type="radio" name="q8" value="4" /> ④ 여름방학 음악캠프</label>
+      <label><input type="radio" name="q8" value="5" /> ⑤ 여름방학 미술캠프</label>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="question" data-q="9">
+    <div class="q-title">9. 하나가 일하는 지적팀의 직원 이름이 아닌것은? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q9" value="1" /> ① 전소현</label>
+      <label><input type="radio" name="q9" value="2" /> ② 문수영</label>
+      <label><input type="radio" name="q9" value="3" /> ③ 강명화</label>
+      <label><input type="radio" name="q9" value="4" /> ④ 조용태</label>
+      <label><input type="radio" name="q9" value="5" /> ⑤ 박윤옥</label>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="question" data-q="10">
+    <div class="q-title">10. 하나는 기타연습중입니다. 하나가 최종적으로 기타로 치고싶어하는 노래는? [10만원]</div>
+    <div class="options">
+      <label><input type="radio" name="q10" value="1" /> ① 코타로 오시오 – Twilight </label>
+      <label><input type="radio" name="q10" value="2" /> ② 센과 치히로의 행방불명ost - 언제나 몇번이라도 </label>
+      <label><input type="radio" name="q10" value="3" /> ③ Angelina - Tommy Emmanuel </label>
+      <label><input type="radio" name="q10" value="4" /> ④ 어쿠스틱체이서-만추 </label>
+      <label><input type="radio" name="q10" value="5" /> ⑤ 김윤아 - 봄날은간다 </label>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="question" data-q="11">
+    <div class="q-title">11. 윤시우 얼굴의 점의 개수는? [2만원]</div>
+    <input type="text" name="q11" placeholder="정답을 입력하세요" />
+  </div>
+
+  <!-- 12 -->
+  <div class="question" data-q="12">
+    <div class="q-title">12. 하나가 좋아하는 호시노겐은 몇년생일까요? [2만원]</div>
+    <input type="text" name="q12" placeholder="정답을 입력하세요" />
+  </div>
+
+  <!-- 13 -->
+  <div class="question" data-q="13">
+    <div class="q-title">13. 윤시우가 알려준 신조어입니다. 맛있는것을 먹거나 기분 좋을 때 쓰는 말. 1990~2000년에도 쓰던 말이 다시 유행하고 있습니다. 이것은 무엇일까요? [2만원]</div>
+    <input type="text" name="q13" placeholder="정답을 입력하세요" />
+  </div>
+
+  <!-- 14 -->
+  <div class="question" data-q="14">
+    <div class="q-title">14. 하나가 자주쓰는 아이디는 무엇일까요? [2만원]</div>
+    <input type="text" name="q14" placeholder="정답을 입력하세요" />
+  </div>
+
+  <!-- 15 -->
+  <div class="question" data-q="15">
+    <div class="q-title">15. 윤시우가 3번 이상 본 영화는 많지 않습니다. 그중 1940년대 조선어학회와 관련된 영화의 제목은? [2만원] </div>
+    <input type="text" name="q15" placeholder="정답을 입력하세요" />
+  </div>
+
+   <div class="actions">
+    <button type="button" onclick="gradeQuiz()">제출 및 채점</button>
+    <button type="reset" class="secondary">초기화</button>
+  </div>
+</form>
+
+<div id="result"></div>
+
+<script>
+  // 정답키: 객관식 -> "1"~"5", 단답형 -> 문자열
+  // 네가 제공한 순서: 2/3/4/2/4/3/5/3/1/1/3/1981/야르/secrethana/말모이
+  const answerKey = [
+    "2", // Q1
+    "3", // Q2
+    "4", // Q3
+    "2", // Q4
+    "4", // Q5
+    "3", // Q6
+    "5", // Q7
+    "3", // Q8
+    "1", // Q9
+    "1", // Q10
+    "3", // Q11
+    "1981", // Q12
+    "야르", // Q13
+    "secrethana", // Q14
+    "말모이", // Q15
+  ];
+
+  // 배점표 (문제별)
+  const points = [
+    10, // 1
+    10, // 2
+    10, // 3
+    10, // 4
+    10, // 5
+    10, // 6
+    10, // 7
+    10, // 8
+    10, // 9
+    10, // 10
+    2, // 11
+    2, // 12
+    2, // 13
+    2, // 14
+    2, // 15
+  ];
+
+  // 비교용 정규화 (공백 제거, 소문자, 전각/반각 하이픈/따옴표 간단 정리, 쉼표 주변 공백 제거)
+  function normalize(s) {
+    const t = (s || "").toString()
+      .replace(/\s/g, "")
+      .toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/，/g, ",")
+      .replace(/‐|‑|‒|–|—/g, "-")
+      .replace(/、/g, ",")
+      .replace(/,+/g, ",");
+    return t;
+  }
+
+  function gradeQuiz() {
+    const nickname = document.getElementById("nickname").value.trim();
+    if (!nickname) {
+      alert("닉네임을 입력해주세요.");
+      return;
+    }
+
+    let totalAvailable = 0;
+    let earned = 0;
+    const answers = [];
+    const totalQuestions = answerKey.length;
+
+    for (let i = 0; i < totalQuestions; i++) {
+      const qNum = i + 1;
+      const key = answerKey[i];
+      const pt = Number(points[i] || 0);
+      if (!isNaN(pt)) totalAvailable += pt;
+
+      let userVal = "";
+
+      // 라디오 우선
+      const checked = document.querySelector(`input[name="q${qNum}"]:checked`);
+      if (checked) {
+        userVal = checked.value;
+      } else {
+        const field = document.querySelector(`[name="q${qNum}"]`);
+        userVal = field ? field.value : "";
+      }
+
+      // 채점
+      let correct = false;
+      if (/^[1-5]$/.test(key)) {
+        // 객관식
+        correct = userVal === key;
+      } else {
+        // 단답형
+        correct = normalize(userVal) === normalize(key);
+      }
+
+      if (correct) earned += pt;
+
+      answers.push({ question: qNum, user: userVal, key, correct, pt });
+    }
+
+    const result = document.getElementById("result");
+    const percent = totalAvailable ? ((earned / totalAvailable) * 100).toFixed(1) : 0;
+
+    result.innerHTML = `
+      <div class="nick">닉네임: ${nickname}</div>
+      <div>획득 점수: ${earned}점 / ${totalAvailable}점 (${percent}%)</div>
+      <div class="score-breakdown">
+        ${answers.map(a => `Q${a.question}: ${a.correct ? "✔" : "✘"} (${a.pt}점${a.correct ? " 획득" : ""})`).join("<br/>")}
+      </div>
+    `;
+  }
+</script>
+
+</body>
+</html>
